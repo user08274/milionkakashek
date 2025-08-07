@@ -1,0 +1,2568 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(523,5): warning MSB8004: каталог Intermediate заканчивается не косой чертой.  Этот экземпляр сборки добавит косую черту, поскольку она необходима для правильного определения каталога Intermediate.
+  imgui_stdlib.cpp
+  imgui_impl_dx9.cpp
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_freetype.cpp
+  imgui_widgets.cpp
+  imgui_impl_win32.cpp
+  hooks.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\dep\imgui\misc\freetype\imgui_freetype.cpp(38,10): error C1083: Не удается открыть файл включение: ft2build.h: No such file or directory,
+  interfaces.cpp
+  netvars.cpp
+  scripting.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/hooks/hooks.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/interfaces/interfaces.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/scripting/scripting.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/netvars/netvars.cpp")
+  
+  settings.cpp
+  util.cpp
+  v2 exports.cpp
+  debug_overlay.cpp
+  easing.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/util/util.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/util/util.cpp")
+  
+  input.cpp
+  logging.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,78): error C2664: "auto std::make_format_args<std::format_context,std::string,float,float>(std::string &,float &,float &)": невозможно преобразовать аргумент 2 из "float" в "float &"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,130):
+      Неконстантная ссылка может быть связана только с левосторонним значением
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2879,17):
+       см. объявление "std::make_format_args"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,78):
+      при попытке сопоставить список аргументов "(std::string, float, float)"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,26): error C2672: "std::__p2286::vformat": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2980,20):
+      может быть "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,26):
+          "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2972,19):
+      или       "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,26):
+          "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2964,20):
+      или       "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,26):
+          "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2956,19):
+      или       "std::string std::__p2286::vformat(const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(149,26):
+          "std::string std::__p2286::vformat(const std::string_view,const std::format_args)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(151,47): error C3536: text: не может использоваться до инициализации
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(153,104): error C3536: text_size: не может использоваться до инициализации
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(154,17): error C2660: render::draw_text: функция не принимает 3 аргументов
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\render\render.h(86,10):
+       см. объявление "render::draw_text"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\debug\debug_overlay.cpp(154,17):
+      при попытке сопоставить список аргументов "(initializer list, initializer list, e_font)"
+  
+  math.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\gui\text_input\text_input.h(3,9): warning C4005: STB_TEXTEDIT_CHARTYPE: изменение макроопределения
+  (компиляция исходного файла "engine/input/input.cpp")
+      C:\Users\Angell\Desktop\millionware-fix-aloof\dep\imgui\imgui_internal.h(185,9):
+      см. предыдущее определение "STB_TEXTEDIT_CHARTYPE"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\gui\text_input\text_input.h(4,9): warning C4005: STB_TEXTEDIT_POSITIONTYPE: изменение макроопределения
+  (компиляция исходного файла "engine/input/input.cpp")
+      C:\Users\Angell\Desktop\millionware-fix-aloof\dep\imgui\imstb_textedit.h(298,9):
+      см. предыдущее определение "STB_TEXTEDIT_POSITIONTYPE"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\gui\text_input\text_input.h(5,9): warning C4005: STB_TEXTEDIT_UNDOSTATECOUNT: изменение макроопределения
+  (компиляция исходного файла "engine/input/input.cpp")
+      C:\Users\Angell\Desktop\millionware-fix-aloof\dep\imgui\imgui_internal.h(187,9):
+      см. предыдущее определение "STB_TEXTEDIT_UNDOSTATECOUNT"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\gui\text_input\text_input.h(6,9): warning C4005: STB_TEXTEDIT_UNDOCHARCOUNT: изменение макроопределения
+  (компиляция исходного файла "engine/input/input.cpp")
+      C:\Users\Angell\Desktop\millionware-fix-aloof\dep\imgui\imgui_internal.h(188,9):
+      см. предыдущее определение "STB_TEXTEDIT_UNDOCHARCOUNT"
+  
+  pe.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "engine/math/math.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(29,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/math/math.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/logging/logging.cpp")
+  
+  render.cpp
+  security.cpp
+  lag_comp.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "engine/security/security.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "engine/security/security.cpp")
+  
+  legitbot.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/lagcompensation/lag_comp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/legitbot.cpp")
+  
+  triggerbot.cpp
+  fake_ping.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/assistance/triggerbot/triggerbot.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(29,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/fake%20ping/fake_ping.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2664: "auto std::make_format_args<std::format_context,_Ty,const std::string>(_Ty &,const std::string &)": невозможно преобразовать аргумент 1 из "_Ty" в "_Ty &"
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2664:         with
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2664:         [
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2664:             _Ty=int
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2664:         ]
+  (компиляция исходного файла "core/settings/settings.cpp")
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+      Неконстантная ссылка может быть связана только с левосторонним значением
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2879,17):
+       см. объявление "std::make_format_args"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+      при попытке сопоставить список аргументов "(_Ty, const std::string)"
+          with
+          [
+              _Ty=int
+          ]
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\settings\settings.cpp(384,22):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void logging::warning<int,const std::string&>(const std::string &,int &&,const std::string &)"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2672: "vformat": не найдена соответствующая перегруженная функция
+  (компиляция исходного файла "core/settings/settings.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2980,20):
+      может быть "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+          "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2972,19):
+      или       "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+          "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2964,20):
+      или       "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+          "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2956,19):
+      или       "std::string std::__p2286::vformat(const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+          "std::string std::__p2286::vformat(const std::string_view,const std::format_args)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5): error C2661: logging::print: нет перегруженной функции, принимающей 1 аргументов
+  (компиляция исходного файла "core/settings/settings.cpp")
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\engine\logging\logging.h(45,5):
+      при попытке сопоставить список аргументов "(e_log_severity)"
+  
+  damage_logs.cpp
+  decoy.cpp
+  event_listener.cpp
+  footsteps.cpp
+  game_events.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/damage%20logs/damage_logs.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/decoy/decoy.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/game_events.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/event_listener.cpp")
+  
+  inferno.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\features\game events\decoy\decoy.cpp(12,10): error C1083: Не удается открыть файл включение: ../../../dep/imgui/imgui.h: No such file or directory,
+  smoke.cpp
+  hitchance.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/inferno/inferno.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/game%20events/smoke/smoke.cpp")
+  
+  item_definitions.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/hitchance/hitchance.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\features\game events\inferno\inferno.cpp(13,10): error C1083: Не удается открыть файл включение: ../../../dep/imgui/imgui.h: No such file or directory,
+  kit_parser.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\features\game events\smoke\smoke.cpp(12,10): error C1083: Не удается открыть файл включение: ../../../dep/imgui/imgui.h: No such file or directory,
+  skin_changer.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/item_definitions.cpp")
+  
+  lagcompensation.cpp
+  miscellaneous.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\array(19,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/skin_changer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(29,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/lagcompensation/lagcompensation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/inventory%20changer/kit_parser.cpp")
+  
+  engine_prediction.cpp
+  movement.cpp
+  nade_prediction.cpp
+  esp.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/movement/engine%20prediction/engine_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(29,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/nade%20prediction/nade_prediction.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/movement/movement.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+  weather.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/entities/esp.cpp")
+  
+  world.cpp
+  label.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(29,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/world/weather.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\features\visuals\entities\esp.cpp(27,10): error C1083: Не удается открыть файл включение: ../../../dep/imgui/imgui.h: No such file or directory,
+  calc_view.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "features/visuals/world/world.cpp")
+  
+  create_move.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/calc_view.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/calc_view.cpp")
+  
+  do_post_screen_effects.cpp
+  draw_model_execute.cpp
+  draw_print_text.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/do_post_screen_effects.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/draw_model_execute.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/draw_print_text.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "hooks/create_move.cpp")
+  
+  emit_sound.cpp
+  enable_world_fog.cpp
+  engine_paint.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/emit_sound.cpp")
+  
+  fire_event_client_side.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/enable_world_fog.cpp")
+  
+  frame_stage_notify.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/engine_paint.cpp")
+  
+  get_color_modulation.cpp
+  get_demo_playback_parameters.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/fire_event_client_side.cpp")
+  
+  get_player_info.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/frame_stage_notify.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_color_modulation.cpp")
+  
+  get_screen_aspect_ratio.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_demo_playback_parameters.cpp")
+  
+  is_connected.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_player_info.cpp")
+  
+  is_playing_demo.cpp
+  is_using_static_prop_debug_modes.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/get_screen_aspect_ratio.cpp")
+  
+  level_init_post_entity.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/is_connected.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/is_playing_demo.cpp")
+  
+  level_shutdown_pre_entity.cpp
+  list_leaves_in_box.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/is_using_static_prop_debug_modes.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_init_post_entity.cpp")
+  
+  lock_cursor.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/level_shutdown_pre_entity.cpp")
+  
+  override_config.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/list_leaves_in_box.cpp")
+  
+  override_mouse_input.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/lock_cursor.cpp")
+  
+  override_view.cpp
+  play_step_sound.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_mouse_input.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_config.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/override_view.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+  present.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/play_step_sound.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/present.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/present.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/present.cpp")
+  
+  push_notice.cpp
+  reset.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "hooks/override_view.cpp")
+  
+  screen_size_changed.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/reset.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/reset.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/push_notice.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/screen_size_changed.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "hooks/present.cpp")
+  
+  send_datagram.cpp
+  shutdown.cpp
+  write_user_cmd_delta_to_buffer.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/shutdown.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/shutdown.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/send_datagram.cpp")
+  
+  lua_game.cpp
+  lua_callback.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "lua/lua_callback.cpp")
+  
+  lua_context.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "lua/lua_context.cpp")
+  
+  lua_handler.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "lua/lua_game.cpp")
+  
+  main.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "lua/lua_handler.cpp")
+  
+  cheat.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "hooks/write_user_cmd_delta_to_buffer.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+  exports.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+  sdk.cpp
+  base_element.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "core/cheat/cheat.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C2039: "string": не является членом "std".
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(1163,1):
+       см. объявление "std"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,17): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "notice_text"
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\core\cheat\cheat.h(33,24): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "source%20engine/sdk.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,107): error C2664: "auto std::make_format_args<std::format_context,DWORD64>(DWORD64 &)": невозможно преобразовать аргумент 1 из "DWORD64" в "DWORD64 &"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,137):
+      Неконстантная ссылка может быть связана только с левосторонним значением
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2879,17):
+       см. объявление "std::make_format_args"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,107):
+      при попытке сопоставить список аргументов "(DWORD64)"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,64): error C2672: "std::__p2286::vformat": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2980,20):
+      может быть "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,64):
+          "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2972,19):
+      или       "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,64):
+          "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2964,20):
+      или       "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,64):
+          "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2956,19):
+      или       "std::string std::__p2286::vformat(const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,64):
+          "std::string std::__p2286::vformat(const std::string_view,const std::format_args)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,21): error C2672: "std::make_pair": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\utility(576,67):
+      может быть "std::pair<_Unrefwrap_helper<decay<_Ty>::type>::type,_Unrefwrap_helper<decay<_Ty2>::type>::type> std::make_pair(_Ty1 &&,_Ty2 &&) noexcept(<expr>)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(192,21):
+          "std::pair<_Unrefwrap_helper<decay<_Ty>::type>::type,_Unrefwrap_helper<decay<_Ty2>::type>::type> std::make_pair(_Ty1 &&,_Ty2 &&) noexcept(<expr>)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,63): error C2664: "auto std::make_format_args<std::format_context,const std::basic_string<char,std::char_traits<char>,std::allocator<char>>,DWORD64>(const std::basic_string<char,std::char_traits<char>,std::allocator<char>> &,DWORD64 &)": невозможно преобразовать аргумент 2 из "DWORD64" в "DWORD64 &"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,143):
+      Неконстантная ссылка может быть связана только с левосторонним значением
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2879,17):
+       см. объявление "std::make_format_args"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,63):
+      при попытке сопоставить список аргументов "(const std::basic_string<char,std::char_traits<char>,std::allocator<char>>, DWORD64)"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,32): error C2672: "std::__p2286::vformat": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2980,20):
+      может быть "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,32):
+          "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2972,19):
+      или       "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,32):
+          "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2964,20):
+      или       "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,32):
+          "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2956,19):
+      или       "std::string std::__p2286::vformat(const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(220,32):
+          "std::string std::__p2286::vformat(const std::string_view,const std::format_args)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(224,41): error C2664: "auto std::make_format_args<std::format_context,uintptr_t,std::string>(uintptr_t &,std::string &)": невозможно преобразовать аргумент 1 из "uintptr_t" в "uintptr_t &"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(224,91):
+      Неконстантная ссылка может быть связана только с левосторонним значением
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2879,17):
+       см. объявление "std::make_format_args"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(224,41):
+      при попытке сопоставить список аргументов "(uintptr_t, std::string)"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(223,29): error C2672: "std::__p2286::vformat": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2980,20):
+      может быть "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(223,29):
+          "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2972,19):
+      или       "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(223,29):
+          "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2964,20):
+      или       "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(223,29):
+          "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2956,19):
+      или       "std::string std::__p2286::vformat(const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(223,29):
+          "std::string std::__p2286::vformat(const std::string_view,const std::format_args)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(227,13): error C3536: message: не может использоваться до инициализации
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(227,21): error C2297: "+=": недопустимо, поскольку тип правого операнда — "char *"
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(227,21): error C2040: +=: "<error type>" отличается по уровням косвенного обращения от "char *"
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(246,29): error C2088: встроенный оператор "+=" не может быть применен к операнду типа "std::string"
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,72): error C2664: "auto std::make_format_args<std::format_context,const std::basic_string<char,std::char_traits<char>,std::allocator<char>>,DWORD64>(const std::basic_string<char,std::char_traits<char>,std::allocator<char>> &,DWORD64 &)": невозможно преобразовать аргумент 2 из "DWORD64" в "DWORD64 &"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,116):
+      Неконстантная ссылка может быть связана только с левосторонним значением
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2879,17):
+       см. объявление "std::make_format_args"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,72):
+      при попытке сопоставить список аргументов "(const std::basic_string<char,std::char_traits<char>,std::allocator<char>>, DWORD64)"
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,37): error C2672: "std::__p2286::vformat": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2980,20):
+      может быть "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,37):
+          "std::wstring std::__p2286::vformat(const std::locale &,const std::wstring_view,const std::wformat_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2972,19):
+      или       "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,37):
+          "std::string std::__p2286::vformat(const std::locale &,const std::string_view,const std::format_args)": ожидаются аргументы 3 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2964,20):
+      или       "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,37):
+          "std::wstring std::__p2286::vformat(const std::wstring_view,const std::wformat_args)": ожидаются аргументы 2 — 1 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\format(2956,19):
+      или       "std::string std::__p2286::vformat(const std::string_view,const std::format_args)"
+          C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(248,37):
+          "std::string std::__p2286::vformat(const std::string_view,const std::format_args)": ожидаются аргументы 2 — 1 предоставлены
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(253,17): error C2297: "+=": недопустимо, поскольку тип правого операнда — "char *"
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(253,17): error C2040: +=: "<error type>" отличается по уровням косвенного обращения от "char *"
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(255,9): error C2660: MessageBoxA: функция не принимает 3 аргументов
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winuser.h(9227,1):
+       см. объявление "MessageBoxA"
+      C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\main.cpp(255,9):
+      при попытке сопоставить список аргументов "(nullptr, nullptr, long)"
+  
+  button.cpp
+  category.cpp
+  checkbox.cpp
+  color_picker.cpp
+  group.cpp
+  ui.cpp
+  key_bind.cpp
+  select.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "float". Ожидается "код выражения"
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,31): error C2760: синтаксическая ошибка: непредвиденный элемент "newline". Ожидается "код выражения"
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C3409: пустой блок атрибута не допускается
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2143: синтаксическая ошибка: отсутствие "]" перед "константа"
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(8,37): error C2059: синтаксическая ошибка: константа
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,18): error C3646: quaternion: неизвестный спецификатор переопределения
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(51,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,18): error C3646: quaternion_alignement: неизвестный спецификатор переопределения
+  (компиляция исходного файла "ui/ui.cpp")
+  
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\source engine\studio.h(57,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "ui/ui.cpp")
+  
+  slider.cpp
+  tab.cpp
+C:\Users\Angell\Desktop\millionware-fix-aloof\sdk\lua\lua_internal.hpp(4,10): error C1083: Не удается открыть файл включение: ../../../dep/luajit/src/lua.hpp: No such file or directory,
+  (компиляция исходного файла "ui/ui.cpp")
+  
+  text_input.cpp
+  window.cpp
+  layout.cpp
